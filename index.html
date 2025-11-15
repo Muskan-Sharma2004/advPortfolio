@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muskan - Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,500;0,600;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sirin+Stencil&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: rgb(0, 0, 33);
+        color: white;
+        font-family: "Poppins", sans-serif;
+      }
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+        background-color: rgb(18, 18, 62);
+      }
+      nav ul {
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        list-style-type: none;
+        margin: 0 23px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: white;
+      }
+      nav ul li a:hover {
+        color: lightskyblue;
+        font-size: 1.1rem;
+      }
+      main hr{
+        border: 0;
+        background-color:lightskyblue ;
+        height:1.2px ;
+        margin:60px 84px ;
+      }
+      .sb{
+        color: lightskyblue;
+        font-size: 2.75rem;
+        text-decoration:underline;
+      }
+      .left {
+        font-size: 1.5rem;
+      }
+      .firstSection {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 130px 0;
+      }
+      .firstSection > div {
+        width: 30%;
+      }
+      .leftSection {
+        font-size: 2.5rem;
+        margin: 30px 0;
+      }
+      .leftSection .btn {
+        padding: 12px;
+        background:#1e2167;
+        color: white;
+        border: 2px solid white;
+        border-radius:6px ;
+        font-size:20px ;
+        cursor: pointer;
+      }
+      .leftSection .buttons{
+        padding: 50px 0;
+      }
+      .leftSection .btn:hover{
+        font-size: 23px;
+        background: lightskyblue;
+      }
+      .rightSection img {
+        width: 80%;
+      }
+      .purple {
+        color: lightskyblue;
+      }
+      .gray{
+        color: lightskyblue;
+        font-size: 19px;
+      }
+      #element{
+        color:lightskyblue;
+      }
+      .secondSection{
+        max-width: 80vw;
+        margin: auto;
+        height: 80vh;
+      }
+       .secondSection h1{
+       font-size: 1.6rem;
+      }
+      .secondSection .horizontal{
+       background-color: white;
+       width: 64vw ;
+       height:2px ;
+       margin:56px 0 ;
+       display: flex;
+      }
+      .secondSection .vertical{
+        height: 93px;
+        width :1px;
+        background-color: white;
+        margin: 0 120px;
+      }
+      .vertical-text1{
+       position: relative;
+       top: -23px;
+       left: -31px;
+       width: 150px;
+      }
+      .vertical-desc1{
+       position: relative;
+       top: 14px;
+       left: -36px;
+       color: gray;
+       width: 150px;
+      }
+       .vertical-text2{
+       position: relative;
+       top: 20px;
+       left: -16px;
+       width: 150px;
+      }
+      .vertical-desc2{
+       position: relative;
+       top: 47px;
+       left: -36px;
+       color: gray;
+       width: 150px;
+      }
+       .vertical-text3{
+       position: relative;
+       top: 16px;
+       left: -31px;
+       width: 150px;
+      }
+      .vertical-desc3{
+       position: relative;
+       top: 42px;
+       left: -36px;
+       color: gray;
+       width: 150px;
+      }
+       .vertical-text4{
+       position: relative;
+       top: 29px;
+       left: -31px;
+       width: 150px;
+      }
+      .vertical-desc4{
+       position: relative;
+       top: 48px;
+       left: -36px;
+       color: gray;
+       width: 150px;
+      }
+      .image-top{
+        width: 34px;
+        position: relative;
+        top: -32px;
+        left: -36px;
+      }
+      .image-top1 {
+        width: 34px;
+        position: relative;
+        top: -75px ;
+        left: 0px;
+      }
+      .image-top2{
+     width: 25px;
+     position: relative;
+     top: -116px;
+     left: 35px;
+    }
+    footer{
+      background-color:rgb(16, 2, 2) ;
+      
+     
+    }
+    .footer{
+      display: flex;
+      padding: 23px 122px;
+      justify-content: space-evenly;
+    }
+     .footer ul{
+      list-style: none;
+      
+    }
+   .footer-second ul li a{
+    text-decoration: none;
+    color: white;
+   }
+   .footer-second ul li a:hover{
+    color: lightblue;
+   }
+    .footer li:hover{
+      color: lightskyblue; 
+    }
+    .social-logo {
+   width: 20px;
+   height: 20px;
+   vertical-align: middle;
+   margin-right: 8px;
+    }
+    .footer > div {
+      width: 223px;
+    }
+    footer .footer-rights{
+      text-align: center;
+      color: gray;
+      padding:12px 0;
+    }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left"><span class="sb">MUSKAN'S</span> PORTFOLIO</div>
+        <div class="right">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="projects.html">PROJECTS</a></li>
+            <li><a href="contact.html">CONTACT ME</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="firstSection">
+        <div class="leftSection">
+          Hey there !
+          <div>I’m <span class="purple"> Muskan Sharma.</span></div>
+
+          <div>I'm Passionate about</div>
+          <span id="element"></span>
+          <div class="buttons">
+             <a href="resume.pdf" download target="_blank">
+            <button class="btn">Download Resume </button></a>
+            <a href="https://github.com/Muskan-Sharma2004" target="_blank">
+            <button class="btn">Visit Github</button></a>
+          </div>
+        </div>
+        <div class="rightSection">
+          <img src="dev.jpg" alt="" />
+        </div>
+      </section>
+<hr>      
+      <section class="secondSection">
+        <span class="gray">Explore my</span>
+        <h1>Work Experiences</h1>
+        <div class="horizontal">
+        <div class="vertical">
+          <image class="image-top" src="developer.png" alt="">
+           <image class="image-top1" src="html.png" alt="">
+           <image class="image-top2" src="css.png" alt=""> 
+
+            <div class="vertical-text1">
+              HTML-CSS-Javascript
+            </div>
+            <div class="vertical-desc1">
+              Skilled in front-end technologies including HTML, CSS, and JavaScript to build responsive and interactive web pages.
+            </div>
+        </div>
+        <div class="vertical">
+          <image class="image-top" src="developer.png" alt="">
+           <image class="image-top1" src="cpp.png" alt="">
+            
+
+            <div class="vertical-text2">
+              C++
+            </div>
+            <div class="vertical-desc2">
+              Gained solid understanding of C++ for developing logical and optimized solutions to real-world problems
+            </div>
+        </div>
+        <div class="vertical">
+          <image class="image-top" src="developer.png" alt="">
+           <image class="image-top1" src="python.png" alt="">
+           
+
+            <div class="vertical-text3">
+              Python
+            </div>
+            <div class="vertical-desc3">
+              Harnessing the versatility of Python to automate, analyze, and innovate
+            </div>
+        </div>
+        <div class="vertical">
+           <image class="image-top" src="developer.png" alt="">
+           <image class="image-top1" src="mysql.png" alt="">
+            
+
+            <div class="vertical-text4">
+              MySQL
+            </div>
+            <div class="vertical-desc4">
+             Turning raw data into structured insights with the power of MySQL
+            </div>
+        </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer">
+        <div class="footer-first">
+          <h3><span class="sb">Muskan's </span> Portfolio</h3>
+        </div>
+        <div class="footer-second">
+          <ul>
+           <li><a href="">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="projects.html">PROJECTS</a></li>
+            <li><a href="contact.html">CONTACT ME</a></li>
+          </ul>
+        </div>
+        <div class="footer-third">
+           <ul>
+            <li><a href="https://instagram.com/muskaan._.sharma16" target="_blank"  style="color: white; text-decoration: none;"></a>
+              <img src="insta.png" alt="Instagram" class="social-logo"> Instagram</a></li>
+            <li>
+              <a href="https://linkedin.com/in/muskan-9518b1295" target="_blank" style="color: white; text-decoration: none;"></a><img src="linke.png" alt="Linkedin" class="social-logo"> Linkedin</a></li>
+            
+          </ul>
+        </div>
+        
+      </div>
+      <div class="footer-rights">
+       Copyright &#169; www.muskansportfolio.com | All rights reserved      </div>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: [
+          "Web Developer .",
+          "Programmar .",
+          "Database Designer .",
+          "Data Analyst .",
+        ],
+        typeSpeed: 50,
+      });
+    </script>
+  </body>
+</html>
